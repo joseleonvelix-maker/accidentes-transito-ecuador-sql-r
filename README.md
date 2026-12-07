@@ -3,7 +3,7 @@
 
 Proyecto de **Ingeniería de Datos** (ESPOL) · Autor: **José León Veliz**
 
-> **Nota:** el script de R de este repositorio es una **reconstrucción** del análisis original, hecha a partir de los pasos documentados en el informe del taller. El script original no se conservó y esta versión todavía no se ha vuelto a ejecutar. Las cifras de la sección *Resultados* (Dim1 ≈ 49,8 %, Dim2 ≈ 25,4 % y los 3 grupos) vienen de la corrida original.
+> **Nota:** el script de R (y la parte final del SQL: calidad de datos y vista `lvSiniestros`) es una **reconstrucción** del análisis original, hecha a partir de los pasos documentados en el informe del taller. Los archivos originales no se conservaron y esta versión todavía no se ha vuelto a ejecutar. Las cifras de la sección *Resultados* (Dim1 ≈ 49,8 %, Dim2 ≈ 25,4 % y los 3 grupos) vienen de la corrida original.
 
 **Stack:** SQL Server (T-SQL, vistas, pivot con `CASE WHEN`) · R (`DBI`/`odbc`, `FactoMineR`, `factoextra`) · PCA · clustering jerárquico
 
