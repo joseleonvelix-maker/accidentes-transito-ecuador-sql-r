@@ -3,6 +3,8 @@
 # Análisis exploratorio y multivariante (PCA + clustering jerárquico)
 # Datos: vista lvSiniestros (SQL Server)
 # Autor: José León Veliz
+# NOTA: reconstrucción del script original (que no se conservó), siguiendo los
+# pasos del informe del taller. Aún no se ha vuelto a ejecutar.
 # ============================================================
 
 # ---------- 1. Librerías ----------

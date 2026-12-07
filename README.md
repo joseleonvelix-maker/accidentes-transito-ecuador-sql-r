@@ -3,6 +3,8 @@
 
 Proyecto de **Ingeniería de Datos** (ESPOL) · Autor: **José León Veliz**
 
+> **Nota:** el script de R de este repositorio es una **reconstrucción** del análisis original, hecha a partir de los pasos documentados en el informe del taller. El script original no se conservó y esta versión todavía no se ha vuelto a ejecutar. Las cifras de la sección *Resultados* (Dim1 ≈ 49,8 %, Dim2 ≈ 25,4 % y los 3 grupos) vienen de la corrida original.
+
 **Stack:** SQL Server (T-SQL, vistas, pivot con `CASE WHEN`) · R (`DBI`/`odbc`, `FactoMineR`, `factoextra`) · PCA · clustering jerárquico
 
 ## ¿Qué pregunta responde?
@@ -28,6 +30,8 @@ CSV (16.526 registros)  ──►  SQL Server  ──►  vista lvSiniestros  �
    - **Clustering jerárquico** (distancia euclídea, método de Ward) y corte en 3 grupos.
 
 ## Resultados principales
+*(De la corrida original del taller.)*
+
 - Las dos primeras dimensiones explican cerca del **75 %** de la variabilidad (Dim1 ≈ 49,8 %, Dim2 ≈ 25,4 %).
 - **Dim1** separa los accidentes de **ocupantes** (choque, volcamiento) de los de **peatones** (atropello).
 - **Dim2** se asocia sobre todo con el **género** de la víctima.
