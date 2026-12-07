@@ -1,0 +1,7 @@
+*.csv
+*.xlsx
+.Rhistory
+.RData
+.Rproj.user/
+graficos_siniestros.pdf
+.env
